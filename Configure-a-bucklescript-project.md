@@ -19,3 +19,9 @@ You can click on the link and add the facet to the module:
 Open the project structure ([[img/proj_struct.png]]), and go to the facet entry:
 
 [[img/facet_menu.png]]
+
+Click the plus and select your module.
+
+You can now configure bucklescript:
+
+[[img/bs_facet.png]]
