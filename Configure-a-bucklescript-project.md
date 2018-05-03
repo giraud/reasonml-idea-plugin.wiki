@@ -2,7 +2,8 @@ Idea automatically detect when a bucklescript facet is needed. It is based on th
 
 When the file is detected and there is no facet defined, a popup is shown:
 
-[[https://github.com/reasonml-editor/reasonml-idea-plugin/blob/master/docs/facet_popup.png|alt=facet notification]]
-
+[[blob/master/img/facet_popup.png]]
+ 
 You can click on the link and add the facet to the module:
 
+[[img/add_facet.png]]
