@@ -22,6 +22,6 @@ Open the project structure ([[img/proj_struct.png]]), and go to the facet entry:
 
 Click the plus and select your module.
 
-You can now configure bucklescript:
+You can now configure bucklescript, the bs location must point to a `bs-platform` directory inside a `node_modules`:
 
 [[img/bs_facet.png]]
