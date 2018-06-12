@@ -21,6 +21,6 @@ Use the + icon and locate the directory where you cloned the github project:
 
 ## Set your project SDK
 
-Go to the project menu and select the OCaml SDK:
+Go to the project entry and select the OCaml SDK:
 
 [[img/sdk_04.png]] 
