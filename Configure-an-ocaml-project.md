@@ -1,4 +1,6 @@
-For an OCaml project, you need one of the IDEA product (community or ultimate).
+**prerequesites**: You need one of the IDEA product (community or ultimate).
+
+If you want to have completion and get type annotations, you need to define an SDK.
 
 ## Define a SDK
 
@@ -12,8 +14,14 @@ Locate your ocaml installation:
 
 [[img/sdk_02.png]]
 
+**NOTE**: SDK version extraction is based on a simple regex and it expects that ocaml installation contains the version number.
+If it's not the case, you should probably create a symlink to your real implementation with the version number.
+
+
 You also need to add the directory of the ocaml sources to get some completion
-(You first need to download them from https://github.com/ocaml/ocaml).
+(You first need to download them from https://github.com/ocaml/ocaml). 
+This is needed because the plugin is working at the source level for completion.
+
 
 Use the + icon and locate the directory where you cloned the github project:
 
