@@ -33,7 +33,27 @@ The plugin is entirely written in Java (only version 8 is supported for now).
 Kotlin was not selected for two reasons: Java might be easier for people who
 want to contribute occasionally, and Kotlin workflow is much slower than Java.
 
-# TODO
+# Tools
+
+When developing a functionality, two tools are very important: the PsiViewer and
+the indices viewer.
+ 
+When you start an IntelliJ instance with gradle for debuging, 
+they are automatically downloaded for you and immediately available.
+
+![The Psi viewer tool](/img/arch/psiviewer_01.png)
+
+> The PsiViewer tool to inspect PsiElements of the generated tree from parser
+
+>![The indices viewer tool](/img/arch/indicesviewer_01.png)
+
+> The indices viewer tool let you verify the correctness of the indexing
+
+# Lexer / Parser
+
+
+
+# Other
 
 lexer/parser
 PSIElements, everything's a PSI
