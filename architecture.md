@@ -41,11 +41,11 @@ the indices viewer.
 When you start an IntelliJ instance with gradle for debuging, 
 they are automatically downloaded for you and immediately available.
 
-![The Psi viewer tool](/img/arch/psiviewer_01.png)
+[[/img/arch/psiviewer_01.png]]
 
 > The PsiViewer tool to inspect PsiElements of the generated tree from parser
 
->![The indices viewer tool](/img/arch/indicesviewer_01.png)
+[[/img/arch/indicesviewer_01.png]]
 
 > The indices viewer tool let you verify the correctness of the indexing
 
