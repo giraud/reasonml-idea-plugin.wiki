@@ -49,15 +49,42 @@ they are automatically downloaded for you and immediately available.
 
 > The indices viewer tool let you verify the correctness of the indexing
 
+# Project organisation
+
+The project is built from gradle tasks. The build.gradle can be found at the root of the project directory.
+
+There is a jps-plugin sub project. It was initialy created to integrate bucklescript or dune compilation
+with the normal build process of Idea, see [external build process.](https://www.jetbrains.org/intellij/sdk/docs/reference_guide/frameworks_and_external_apis/external_builder_api.html)
+
+That work has been canceled for lack of time, and jps-plugin contains now shared structures. 
+
+Structure of the sources is:
+- `bs`, `esy`, `dune` contains source code of the corresponding compilers
+- `hints` contains source related to rincewind process
+- `ide` contains all IDE functionalities
+- `lang` contains parser code, PSI definitions, stubs
+
 # Lexer / Parser
 
+## PsiElement
 
+To know more about Program Structure Interface, go to [Jetbrains SDK doc.](https://www.jetbrains.org/intellij/sdk/docs/basics/architectural_overview/psi.html)
+
+Not only every element of a source code must be described as a PSIElement, but also any element that 
+could be used in one of the IDE functionality. For example, all files are also PSI elements: this is needed
+to get functionalities like navigation, refactoring, etc.
+
+[[img/arch/psi_hierarchy.png]]
+
+> Everything is a PSIElement, even the files
+
+Every parser must create a tree of PSIElements. When you have correctly created and referenced PSIElements,
+you get a lot of fucntionalities almost for free.
 
 # Other
 
-lexer/parser
-PSIElements, everything's a PSI
 Indexing
 Performance, stubs
 Resolving: qname finder, psifinder
 fakemodule
+rincewind
