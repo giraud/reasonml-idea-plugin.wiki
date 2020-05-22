@@ -87,6 +87,43 @@ to get functionalities like navigation, refactoring, etc.
 
 Every parser must create a tree of PSIElements.
 
+You will see three different types in the code:
+
+[[img/arch/types.png]]
+
+> TODO: explain
+
+### Lexer
+
+The lexer is automatically generated from the [JFlex](https://www.jflex.de/) 
+file `com\reason\lang\ReasonML.flex`.
+ 
+> If you want to update the generated code, you can `ctrl+shift+g` in the file.
+
+The lexer is used a lot in a performance critical path and must contain the minimum 
+of logic to be the most efficient possible.
+
+`ReasonML.flex` is used for the ReasonML language and the OCaml language.
+`Dune.flex` (in the same directory) is the lexer used for Dune files.
+
+### Parser
+
+The ReasonML/OCaml parser is entirely coded manually, 
+it doesn't use a [Grammar-Kit](https://github.com/JetBrains/Grammar-Kit) grammar.
+
+The first versions of the parser were coded using Grammar-Kit, but we reconsidered
+that option due to many problems. The recovery mechanism was very difficult 
+to use, and debuging a grammar kit generated parser was not satisfying. Handling two different
+languages was also challenging. Plus we wanted to add some semantic and context during the parsing
+to help desambiguate the syntax (unfortunaltely, that point is not really used with the new parser
+ neither).
+
+[[img/arch/parser.png]]
+
+> Generated types are defined in an abstract common class and implemented in two different subclasses.
+
+
+
 # Other
 
 Indexing
