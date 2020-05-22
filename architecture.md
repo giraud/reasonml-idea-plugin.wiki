@@ -119,7 +119,7 @@ languages was also challenging. Plus we wanted to add some semantic and context 
 to help desambiguate the syntax (unfortunaltely, that point is not really used with the new parser
  neither).
 
-[[img/arch/parser.png]]
+[[img/arch/parser2.png]]
 
 > Generated types are defined in an abstract common class and implemented in two different subclasses.
 
