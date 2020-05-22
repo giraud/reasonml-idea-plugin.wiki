@@ -87,7 +87,8 @@ to get functionalities like navigation, refactoring, etc.
 
 Every parser must create a tree of PSIElements.
 
-You will see three different types in the code:
+You will see three different types in the code: ORTokenElementType, ORCompositeElementType, and types that inherit from 
+IStubElementType.
 
 [[img/arch/types.png]]
 
