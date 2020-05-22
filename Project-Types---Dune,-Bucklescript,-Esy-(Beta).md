@@ -1,4 +1,6 @@
-# Supported Project Types (Preview - needs review)
+# Supported Project Types
+_Preview - needs review_
+
 Currently, three project types are supported:
 1. Dune
 2. BuckleScript
