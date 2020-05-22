@@ -12,8 +12,9 @@ symbols for nice navigation, documentation, etc, caching and indexing for fast r
 
 On the other side, an IDE - as the name implies (Integrated) - already has these behaviors
 embedded in the software. With regard to Jetbrains, many man-hours have been invested through
-years of development into the problems of indexing, referencing, etc. They have their own 
+years of development into these exact problems of indexing, referencing, etc. They have their own 
 structures (PSIElements) that you must follow if you want to use the full power of the IDE.
+If you do so, you get a lot of functionalities for free.
 
 Of course, the drawback of not using LSP is that creating a functional plugin needs more work.
 
@@ -21,7 +22,7 @@ Another reason is that the goal of the plugin is to work out of the box as much 
 in the most cross platform way, it means that Windows users will have the same DX than Linux
 or OSX users.
 
-The consequence is that the focus of the plugin is to work at much as possible at the source level.
+The focus of the plugin is to work at much as possible at the source level.
 In a second pass, to improve results, we also use information from compiled typed trees (the cmt files).
 
 Finally, these decisions give us the ability to provide multiple languages implementations easily:
@@ -51,12 +52,18 @@ they are automatically downloaded for you and immediately available.
 
 # Project organisation
 
-The project is built from gradle tasks. The build.gradle can be found at the root of the project directory.
+The project is built using the [gradle IntelliJ plugin](https://github.com/JetBrains/gradle-intellij-plugin).
+The `build.gradle` can be found at the root of the project directory.
 
-There is a jps-plugin sub project. It was initialy created to integrate bucklescript or dune compilation
-with the normal build process of Idea, see [external build process.](https://www.jetbrains.org/intellij/sdk/docs/reference_guide/frameworks_and_external_apis/external_builder_api.html)
+Each version of the IntelliJ is developed in it's own branch (ex: 191-2019.1, 192-2019.2, etc.).
+The main branch is the version just below the latest version (ex: if 2020.1 is the latest released,
+the master branch contains the 2019.2 version).
 
-That work has been canceled for lack of time, and jps-plugin contains now shared structures. 
+You'll find a `jps-plugin` sub project in the sources.
+It was initialy created to integrate bucklescript or dune compilation with the normal build process of Idea,
+see [external build process.](https://www.jetbrains.org/intellij/sdk/docs/reference_guide/frameworks_and_external_apis/external_builder_api.html)
+
+That work has been canceled for lack of time, but `jps-plugin` is still used for shared elements. 
 
 Structure of the sources is:
 - `bs`, `esy`, `dune` contains source code of the corresponding compilers
@@ -78,8 +85,7 @@ to get functionalities like navigation, refactoring, etc.
 
 > Everything is a PSIElement, even the files
 
-Every parser must create a tree of PSIElements. When you have correctly created and referenced PSIElements,
-you get a lot of fucntionalities almost for free.
+Every parser must create a tree of PSIElements.
 
 # Other
 
