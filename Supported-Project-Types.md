@@ -1,5 +1,5 @@
 # Supported Project Types
-_Preview - needs review_
+_**Preview** - This document needs review and is subject to change_
 
 Currently, three project types are supported:
 1. Dune
