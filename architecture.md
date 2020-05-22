@@ -57,7 +57,7 @@ The `build.gradle` can be found at the root of the project directory.
 
 Each version of the IntelliJ is developed in it's own branch (ex: 191-2019.1, 192-2019.2, etc.).
 The main branch is the version just below the latest version (ex: if 2020.1 is the latest released,
-the master branch contains the 2019.2 version).
+the master branch contains the 2019.3 version).
 
 You'll find a `jps-plugin` sub project in the sources.
 It was initialy created to integrate bucklescript or dune compilation with the normal build process of Idea,
@@ -68,8 +68,8 @@ That work has been canceled for lack of time, but `jps-plugin` is still used for
 Structure of the sources is:
 - `bs`, `esy`, `dune` contains source code of the corresponding compilers
 - `hints` contains source related to rincewind process
-- `ide` contains all IDE functionalities
-- `lang` contains parser code, PSI definitions, stubs
+- `ide` contains all editor functionalities
+- `lang` contains parser code, PSI definitions, stubs, etc. for the different languages
 
 # Lexer / Parser
 
